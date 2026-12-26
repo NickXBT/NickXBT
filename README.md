@@ -80,21 +80,11 @@
 
 ---
 
-## 🐍 Contribution Grid & Real-Time Telemetry
-
 <div align="center">
 
-  <!-- Animated Contribution Grid Snake (Full Emerald Green Palette) -->
-  <img src="https://raw.githubusercontent.com/NickXBT/NickXBT/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Grid Snake Animation"/>
+  <img src="https://raw.githubusercontent.com/NickXBT/NickXBT/profile-activity/github-activity.svg" width="100%" alt="Public GitHub activity, pull requests, commits, streaks and 12 weeks of contributions" />
 
-  <br/><br/>
-
-  <!-- Dynamic GitHub Profile Stats Cards in Emerald Green -->
-  <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=NickXBT&show_icons=true&theme=synthwave&hide_border=true&count_private=true" width="48%" alt="GitHub Stats"/>
-    &nbsp;
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=NickXBT&theme=synthwave&hide_border=true&background=0d1117&ring=22c55e&fire=55ff55&currStreakLabel=55ff55" width="48%" alt="Streak Stats"/>
-  </p>
+  <img src="https://raw.githubusercontent.com/NickXBT/NickXBT/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution grid snake animation" />
 
 </div>
 
