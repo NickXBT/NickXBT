@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 320 94" width="1280" height="376" role="img">
+<title>Nick's workbench in Pune at dusk</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#20204e"/><stop offset=".5" stop-color="#a35687"/><stop offset="1" stop-color="#ffb572"/></linearGradient>
+<pattern id="windows" width="8" height="7" patternUnits="userSpaceOnUse"><path fill="#756793" d="M0 0h4v2H0z"/><path fill="#ef9e79" d="M5 4h2v2H5z"/></pattern>
+<g id="tower"><path fill="#302c54" d="M0 0h18v40H0zM4-3h9v3H4z"/><path fill="url(#windows)" d="M2 3h14v35H2z"/></g>
+<g id="rotor"><path fill="#12172f" d="M-2 0h4v4h-4z"/><path stroke="#84f5df" d="M-8 0H8"><animate attributeName="opacity" values="1;.35;1" dur=".24s" repeatCount="indefinite"/></path></g>
+<g id="keys"><path stroke="#8da7ce" stroke-dasharray="3 1" d="M0 0h32"/></g>
+<g id="chip"><path fill="#116259" d="M0 0h27v15H0z"/><path stroke="#e9bc68" stroke-dasharray="1 1" d="M2 2h23M2 13h23"/><path fill="#10192c" d="M7 4h12v7H7z"/><path fill="#b4d2d8" d="M-1 5h6v5h-6z"/><path fill="#6dfdd5" d="M22 5h2v2h-2z"><animate attributeName="opacity" values="1;1;.25;1" dur="2s" repeatCount="indefinite"/></path></g>
+</defs>
+<g shape-rendering="crispEdges">
+<path fill="#101429" d="M0 0h320v94H0z"/>
+<path fill="url(#sky)" d="M0 0h320v66H0z"/>
+<circle cx="230" cy="35" r="14" fill="#ffc68e"/>
+<path fill="#ffc4bc" opacity=".5" d="M202 32h18v1h-18zM235 39h22v1h-22zM36 23h36v1H36zM49 21h28v1H49zM110 13h23v1h-23z"/>
+<path fill="#fff9db" d="M32 10h1v1h-1zM92 19h1v1h-1zM154 6h1v1h-1zM210 10h1v1h-1zM307 18h1v1h-1zM65 7h1v1h-1zM189 22h1v1h-1z"/>
+<path fill="#60416e" d="M0 30h11v3h15v4h13v3h20v4h24v-4h12v-5h19v4h11v5h50v-8h12v-3h16v4h10v4h9v3h16v-3h8v-4h11v-4h16v-4h16v5h17v4h14v28H0z"/>
+<use xlink:href="#tower" x="1" y="46"/><use xlink:href="#tower" x="20" y="38"/><use xlink:href="#tower" x="39" y="48"/><use xlink:href="#tower" x="58" y="43"/><use xlink:href="#tower" x="78" y="51"/><use xlink:href="#tower" x="185" y="48"/><use xlink:href="#tower" x="205" y="54"/><use xlink:href="#tower" x="228" y="50"/><use xlink:href="#tower" x="248" y="47"/><use xlink:href="#tower" x="269" y="40"/><use xlink:href="#tower" x="290" y="47"/><use xlink:href="#tower" x="308" y="43"/>
+<path fill="#11162e" d="M0 60h320v8H0zM46 0h5v65h-5zM193 0h5v65h-5zM300 0h5v65h-5z"/>
+<path fill="#9d5576" d="M51 0h1v60h-1zM198 0h1v60h-1zM299 0h1v60h-1z"/>
+<g transform="translate(268 15)"><g><animateTransform attributeName="transform" type="translate" values="0 0;-3 3;0 0" dur="5s" repeatCount="indefinite"/>
+<use xlink:href="#rotor" x="-13"/><use xlink:href="#rotor" x="13"/>
+<path fill="#13172f" d="M-15 3h30v2h-30zM-7 2H7v6H-7zM-9 7h2v3h-2zM7 7h2v3H7z"/>
+<path fill="#43ecc6" d="M-4 3h8v2h-8z"/><path fill="#ff8259" d="M-1 7h2v2h-2z"/></g></g>
+<path fill="#44324d" d="M0 67h320v22H0z"/><path fill="#ce7963" d="M0 67h320v2H0zM0 87h320v2H0z"/>
+<path fill="#161a35" d="M80 22h64v45H80zM150 27h41v40h-41zM106 65h10v6h-10zM98 70h26v2H98zM167 65h6v6h-6zM160 70h21v2h-21z"/>
+<path fill="#092932" d="M83 25h58v38H83zM153 30h35v33h-35z"/>
+<path fill="#236064" d="M83 25h58v4H83zM153 30h35v4h-35z"/>
+<path fill="#64f3cd" d="M87 33h16v2H87zM91 38h9v2h-9zM103 38h18v2h-18zM92 48h22v2H92zM87 53h9v2h-9z"/>
+<path fill="#ffa765" d="M103 43h19v2h-19zM105 33h10v2h-10z"/>
+<path fill="#c296ff" d="M95 43h6v2h-6zM117 48h14v2h-14z"/>
+<path fill="#75ffcc" d="M87 57h5v2h-5z"><animate attributeName="opacity" values="1;0;1" calcMode="discrete" dur="1.5s" repeatCount="indefinite"/></path>
+<path stroke="#18535b" d="M155 40h31M155 48h31M155 56h31M161 36v24M170 36v24M179 36v24"/>
+<path stroke="#6effbb" fill="none" d="M155 49h4v-3h3v5h3v-3h3V38h2v19h2V46h3v3h4v-4h3v4h4"/>
+<path stroke="#acffe6" d="M156 36v24"><animateTransform attributeName="transform" type="translate" values="0 0;30 0;0 0" dur="4s" repeatCount="indefinite"/></path>
+<path fill="#19182e" d="M87 75h40v10H87z"/><use xlink:href="#keys" x="91" y="77"/><use xlink:href="#keys" x="91" y="80"/><use xlink:href="#keys" x="91" y="83"/>
+<use xlink:href="#chip" x="169" y="71"/>
+<path fill="none" stroke="#f6a454" d="M196 74h7v-8h8v12h9"/>
+<path fill="#121729" d="M214 55h24v24h-24zM219 51h14v5h-14z"/><path fill="#437387" d="M217 58h18v9h-18z"/><circle cx="226" cy="62" r="4" fill="#202b46"/><circle cx="226" cy="62" r="2" fill="#9df5cf"/><path fill="#6dffc0" d="M218 71h4v2h-4z"/>
+<path fill="#171a33" d="M248 65h17v15h-17zM265 68h5v8h-5z"/><path fill="#30b7a6" d="M249 66h14v12h-14zM264 69h4v5h-4z"/><path stroke="#ffdfcc" fill="none" d="M255 62v-3h-2v-4h2v-3M259 61v-3h2v-3"><animate attributeName="opacity" values=".25;.9;.25" dur="3s" repeatCount="indefinite"/></path>
+<path fill="#147969" d="M286 65V51h-4v-7h-5v9h4v5h4v7zM288 64V42h4v-6h4v12h-4v16zM293 62v-8h7v-5h4v9h-7v4z"/><path fill="#be6250" d="M279 61h21v4h-2v10h-17V65h-2z"/>
+<path fill="#0c1224" d="M28 94V77h6V65h10v-5h8V49h-6V32h5v-5h8v-3h17v4h7v5h5v8h-4v13h-4v5h-9v5h9v5h5v7h13v7H76v11z"/>
+<path fill="#ae6446" d="M56 51h13v13H56z"/><path fill="#e9a16e" d="M65 41h16v8h4v3h-5v5H67v-4h-5V43h3z"/>
+<path fill="#131728" d="M65 43h20v6H73v-4h-8z"/><path fill="#89dacf" d="M75 44h7v3h-7z"/>
+<path fill="#334b79" d="M51 63h7v3h12v-3h7v5h4v9h-7v17H43V68h8z"/>
+<path fill="#6493c8" d="M70 64h6v4h4v6h-3v-4h-7z"/><path fill="#d38d60" d="M78 77h17v-2h6v2h3v4H78z"/>
+<path fill="#23304c" d="M36 61h29v4h5v29H30V66h6z"/><path fill="#1bd5ae" d="M36 61h28v2H36zM66 67h2v20h-2z"/>
+<path fill="#080e20" d="M37 69h24v18H37z"/><path fill="#63ebbf" d="M42 73h2v10h-2zM52 73h2v10h-2zM44 74h2v2h-2zM46 76h2v2h-2zM48 78h2v2h-2zM50 80h2v2h-2z"/>
+</g></svg>
