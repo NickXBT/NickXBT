@@ -2,15 +2,7 @@
   <img src="./hello_terminal_animated.svg" width="620" alt="NICK animated terminal" />
 </div>
 
-<img src="./assets/arcade/midnight.svg" width="100%" alt="Pixel art of a neon sports car and a drone racing through a city at sunset" />
-
-<p align="center">
-  <a href="https://github.com/Atharvchaskar008/YCCE-HACKKUMBH2026_DREAMON"><img width="48%" src="./assets/arcade/dreamon.svg" alt="DREAMON wildlife simulation" /></a>
-  <a href="https://github.com/NickXBT/bolohelp"><img width="48%" src="./assets/arcade/bolohelp.svg" alt="BoloHelp voice assistant" /></a>
-  <br />
-  <a href="https://github.com/NickXBT/tracefinders"><img width="48%" src="./assets/arcade/sampark.svg" alt="SAMPARK network analysis" /></a>
-  <a href="https://github.com/NickXBT/PUNEHACKATHON"><img width="48%" src="./assets/arcade/securecode.svg" alt="SecureCode AI" /></a>
-</p>
+<img src="./assets/arcade/nick-lab.svg" width="100%" alt="Nick in a neon electronics lab with a hovering drone, scrolling Python, a Git terminal and a live oscilloscope trace" />
 
 <img src="https://raw.githubusercontent.com/NickXBT/NickXBT/output/github-contribution-grid-snake-dark.svg" width="100%" alt="A snake collecting my GitHub contributions" />
 
