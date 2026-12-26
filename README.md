@@ -1,171 +1,65 @@
 <div align="center">
-
-  <!-- 1. Hacker Terminal Animation Showcase (NICK 3D Figlet Block Terminal) -->
-  <img src="https://raw.githubusercontent.com/NickXBT/NickXBT/main/hello_terminal_animated.svg" width="620" alt="Hacker Terminal Animation NICK" />
-
-  <br/><br/>
-
-  <!-- 2. Relatable AI Neural Telemetry & Graph Analysis Animation SVG -->
-  <img src="https://raw.githubusercontent.com/NickXBT/NickXBT/main/graph_analysis_animation.svg" width="650" alt="NickXBT AI Neural Telemetry Animation" />
-
-  <br/><br/>
-
-  <!-- 3. Dynamic Typing SVG -->
-  <a href="https://github.com/NickXBT">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=1000&color=55FF55&background=0D111700&center=true&vCenter=true&width=750&lines=%E2%9A%A1+AI+Systems+Architect+%26+Full-Stack+Developer;%F0%9F%A4%96+Building+Autonomous+Robotics+%26+AI-Powered+Agents;%F0%9F%9B%A1%EF%B8%8F+SIH+Finalist+%7C+x402+Global+Challenge+Developer;%F0%9F%9A%81+ECE+Student+@+NMIET+Pune+(CGPA+8.64)+%7C+ISRO+Participant" alt="Typing SVG" />
-  </a>
-
-  <br/><br/>
-
-  <!-- 4. Developer Badges -->
-  <img src="https://img.shields.io/badge/Degree-B.Tech%20ECE%20%40%20NMIET-15803D?style=for-the-badge&logo=academic-tree&logoColor=white" alt="ECE Student"/>
-  <img src="https://img.shields.io/badge/CGPA-8.64%20%2F%2010.0-052E16?style=for-the-badge&logo=award&logoColor=white" alt="CGPA"/>
-  <img src="https://img.shields.io/badge/Role-AI_%26_Robotics_Engineer-22C55E?style=for-the-badge&logo=robot&logoColor=white" alt="Role"/>
-  <img src="https://img.shields.io/badge/Repos-17%20Public%20Repositories-55FF55?style=for-the-badge&logo=github&logoColor=black" alt="17 Repos"/>
-
-  <br/><br/>
-
-  <!-- 5. Interactive Buttons -->
-  <a href="https://NickXBT.github.io/resturant">
-    <img src="https://img.shields.io/badge/Portfolio-Live_Showcase-55FF55?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio"/>
-  </a>
-  <a href="https://linkedin.com/in/nikhilawadhwal">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:nikhil24x5183@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-
-  <br/><br/>
-
-  <!-- 6. Profile Views & Follower Telemetry -->
-  <img src="https://komarev.com/ghpvc/?username=NickXBT&color=22c55e&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/NickXBT?style=for-the-badge&color=15803d&labelColor=0d1117&logo=github" alt="Followers"/>
-  <img src="https://img.shields.io/github/stars/NickXBT?style=for-the-badge&color=55ff55&labelColor=0d1117&logo=github" alt="Stars"/>
-
+  <img src="./hello_terminal_animated.svg" width="620" alt="NICK in an animated terminal" />
+  <h2>Hey, I’m Nikhil Awadhwal. Call me Nick.</h2>
+  <p>Electronics and Communication Engineering · PCET’s NMIET · Pune, India</p>
+  <p><a href="https://www.linkedin.com/in/nikhilawadhwal">LinkedIn</a> &nbsp; / &nbsp; <a href="mailto:nikhil24x5183@gmail.com">Email</a> &nbsp; / &nbsp; <a href="https://github.com/NickXBT?tab=repositories">Repositories</a></p>
 </div>
 
-<br/>
+<img src="./assets/pune-workbench.svg" width="100%" alt="Pixel art of Nick at an electronics bench with a drone flying over Pune at sunset" />
+
+## On my workbench
+
+My favorite part of a hackathon is handing someone the keyboard. Can they record a sale just by speaking? Can they draw a highway across a forest and see which habitats it splits?
+
+I build web apps to try out ideas like these. On the electronics side, I’m exploring drone firmware and how to run AI models on small devices.
+
+## Projects you can explore
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [DREAMON](https://github.com/Atharvchaskar008/YCCE-HACKKUMBH2026_DREAMON)
+
+Draw a highway across a simulated forest, add a wildlife crossing and see which areas reconnect.
+
+[Try the wildlife dashboard ↗](https://dreamon-green.vercel.app)
+
+</td>
+<td width="50%" valign="top">
+
+### [BoloHelp](https://github.com/NickXBT/bolohelp)
+
+A voice assistant for kirana shops. Shopkeepers can speak a sale or expense and check a customer’s outstanding balance.
+
+[Explore the voice workflow ↗](https://github.com/NickXBT/bolohelp#readme)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [SAMPARK](https://github.com/NickXBT/tracefinders)
+
+Explore connections across investigation records in a network graph. A link gives investigators a lead to check.
+
+</td>
+<td width="50%" valign="top">
+
+### [SecureCode AI](https://github.com/NickXBT/PUNEHACKATHON)
+
+A code review tool that flags potential security issues and uses Algorand for pay-per-use audits.
+
+</td>
+</tr>
+</table>
+
+## Tools I use
+
+**Software** &nbsp; `Python` `JavaScript` `TypeScript` `Node.js` `PostgreSQL`  
+**Electronics** &nbsp; `C++` `Arduino`  
+**Development** &nbsp; `Git` `Docker` `Vercel`
 
 ---
 
-## 🛠️ Engineering Arsenal // Tech Stack
-
-<div align="center">
-
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-944_KB-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/Python-755_KB-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/HTML5-572_KB-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/TypeScript-213_KB-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/CSS3-113_KB-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-</p>
-
-<br/>
-
-<p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,python,html,css,ts,cpp,nodejs,express,postgres,docker,vercel,git,github,arduino&theme=dark" alt="Skill Icons Matrix"/>
-  </a>
-</p>
-
-</div>
-
----
-
-## 🐍 Contribution Grid & Real-Time Telemetry
-
-<div align="center">
-
-  <!-- Animated Contribution Grid Snake (Full Emerald Green Palette) -->
-  <img src="https://raw.githubusercontent.com/NickXBT/NickXBT/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Grid Snake Animation"/>
-
-  <br/><br/>
-
-  <!-- Dynamic GitHub Profile Stats Cards in Emerald Green -->
-  <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=NickXBT&show_icons=true&theme=synthwave&hide_border=true&count_private=true" width="48%" alt="GitHub Stats"/>
-    &nbsp;
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=NickXBT&theme=synthwave&hide_border=true&background=0d1117&ring=22c55e&fire=55ff55&currStreakLabel=55ff55" width="48%" alt="Streak Stats"/>
-  </p>
-
-</div>
-
----
-
-## ⚡ Featured Projects & Security Operations
-
-<details>
-<summary><b>🕵️ TRACE FINDERS — AI Criminal Network Analysis (SIH Finalist)</b></summary>
-<br/>
-AI-powered criminal network analysis & evidence fusion system engineered to process heterogeneous forensic data.
-<br/>
-📂 <b>Repository</b>: <a href="https://github.com/NickXBT/tracefinders">NickXBT/tracefinders</a>
-</details>
-
-<br/>
-
-<details>
-<summary><b>🛡️ ScanShield — AI Scam & Fraud Detection Platform</b></summary>
-<br/>
-Scans SMS, WhatsApp, emails, screenshots, URLs, and documents to flag phishing and scam risks.
-<br/>
-🔗 <b>Live Demo</b>: <a href="https://scamshield-ten-theta.vercel.app">scamshield-ten-theta.vercel.app</a>
-</details>
-
-<br/>
-
-<details>
-<summary><b>⚡ VibeShield — AI Code Security Auditor (x402 Global Challenge)</b></summary>
-<br/>
-AI agent built at x402 Global Challenge PreHack (Bengaluru) using Algorand HTTP 402 pay-per-use micropayments (~0.5 ALGO/scan) to issue on-chain NFT audit certificates.
-<br/>
-🔗 <b>Live Demo</b>: <a href="https://hackthonn-two.vercel.app">hackthonn-two.vercel.app</a> | 📂 <b>Repo</b>: <a href="https://github.com/NickXBT/x402">NickXBT/x402</a>
-</details>
-
-<br/>
-
-<details>
-<summary><b>🏢 ECE Department ERP — Smart Academic Management System</b></summary>
-<br/>
-Digitizes timetables, certificate approvals, and credit workflows with role-based student/faculty dashboards.
-<br/>
-🔗 <b>Live Demo</b>: <a href="https://ece-campus-erp-8qn9.vercel.app">ece-campus-erp-8qn9.vercel.app</a> | 📂 <b>Repo</b>: <a href="https://github.com/NickXBT/ece-campus-erp">NickXBT/ece-campus-erp</a>
-</details>
-
-<br/>
-
-<details>
-<summary><b>🛒 SmartMart — Queueless Self-Billing App</b></summary>
-<br/>
-Self-checkout retail app with customer portal & admin inventory pricing dashboard.
-<br/>
-📂 <b>Repository</b>: <a href="https://github.com/NickXBT/smartmart-self-billing-app">NickXBT/smartmart-self-billing-app</a>
-</details>
-
----
-
-## 🎯 Active Directives // Current Focus
-
-```yaml
-learning: "AI Autonomous Agents, LLM Orchestration, Data Structures & Algorithms, Drone Firmware"
-building: "ScanShield AI Fraud Detection & VibeShield Web3 Code Security"
-exploring: "ISRO Space Tech AI & Jetson Nano Edge Robotics"
-open_to: "AI / Robotics / Software Engineering Internships & Collaborations"
-```
-
-<div align="center">
-
-  <a href="mailto:nikhil24x5183@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-nikhil24x5183%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  &nbsp;
-  <a href="https://linkedin.com/in/nikhilawadhwal">
-    <img src="https://img.shields.io/badge/LinkedIn-nikhilawadhwal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/NickXBT">
-    <img src="https://img.shields.io/badge/GitHub-NickXBT-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-
-</div>
+**Open to internships and hackathon teams** working on AI, robotics or web apps. [Tell me what you’re building →](https://www.linkedin.com/in/nikhilawadhwal)
