@@ -5,12 +5,15 @@
 
   <br/><br/>
 
-  <img src="./hackathon-log.svg" width="620" alt="Hackathon joke. Me at 9 PM: Let’s keep it simple. Three minutes later: What if we add a drone? Team at 3:47 AM: Is anything flying yet? Me: Just the deadline." />
+  <img src="./hackathon-log.svg" width="620" alt="24 jokes about my weekends at tech events" />
 
   <br/><br/>
 
-  <!-- 2. Relatable AI Neural Telemetry & Graph Analysis Animation SVG -->
-  <img src="https://raw.githubusercontent.com/NickXBT/NickXBT/main/graph_analysis_animation.svg" width="650" alt="NickXBT AI Neural Telemetry Animation" />
+  <a href="./weekends.md">Read all 24 jokes</a>
+
+  <br/><br/>
+
+  <img src="./night-flight.svg" width="800" alt="Night flight animation with a drone and synchronized illustrative code" />
 
   <br/><br/>
 

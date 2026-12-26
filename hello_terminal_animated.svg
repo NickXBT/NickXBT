@@ -48,9 +48,9 @@
     <clipPath id="intro1"><rect x="59" y="102" width="530" height="21"><animate attributeName="width" values="0;0;530;530;0;0" keyTimes="0;0.14;0.20;0.96;0.961;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
     <text x="59" y="118" font-size="15" fill="#e2e5eb" clip-path="url(#intro1)"><tspan fill="#00ff87">&gt;</tspan>&#160;I study electronics at NMIET in Pune.</text>
     <clipPath id="intro2"><rect x="59" y="122" width="530" height="21"><animate attributeName="width" values="0;0;530;530;0;0" keyTimes="0;0.20;0.26;0.96;0.961;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
-    <text x="59" y="138" font-size="15" fill="#e2e5eb" clip-path="url(#intro2)"><tspan fill="#00ff87">&gt;</tspan>&#160;You’ll find me at just about every hackathon.</text>
+    <text x="59" y="138" font-size="15" fill="#e2e5eb" clip-path="url(#intro2)"><tspan fill="#00ff87">&gt;</tspan>&#160;You’ll find me at every tech event in Pune.</text>
     <clipPath id="intro3"><rect x="59" y="142" width="530" height="21"><animate attributeName="width" values="0;0;530;530;0;0" keyTimes="0;0.26;0.32;0.96;0.961;1" dur="12s" repeatCount="indefinite"/></rect></clipPath>
-    <text x="59" y="158" font-size="15" fill="#e2e5eb" clip-path="url(#intro3)"><tspan fill="#00ff87">&gt;</tspan>&#160;I’m usually wiring a board or debugging my code.</text>
+    <text x="59" y="158" font-size="15" fill="#e2e5eb" clip-path="url(#intro3)"><tspan fill="#00ff87">&gt;</tspan>&#160;Hackathons, meetups, workshops. I’m in.</text>
 <g transform="translate(0 26)">
     <!-- ===== NICK FIGLET LETTERS (raw rects, ANSI Shadow style) ===== -->
     <clipPath id="ch0">
