@@ -2,7 +2,7 @@
   <img src="./hello_terminal_animated.svg" width="620" alt="NICK animated terminal" />
 </div>
 
-<img src="./assets/arcade/nick-lab.svg" width="100%" alt="Hey, I’m Nikhil! Nick in a neon electronics lab with a hovering drone, scrolling Python, a Git terminal and a live oscilloscope trace" />
+<img src="./assets/arcade/nick-terminal.svg" width="100%" alt="Hey, I’m Nikhil Awadhwal. I study ECE at PCET’s NMIET in Pune and build web apps and robots." />
 
 <a href="https://github.com/pulls?q=is%3Apr+author%3ANickXBT+is%3Apublic"><img src="./assets/arcade/activity.svg" width="100%" alt="Public pull requests, issues, repositories and weekly GitHub contributions" /></a>
 
