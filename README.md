@@ -9,7 +9,7 @@
 
   <br/><br/>
 
-  <a href="./weekends.md">Read all 24 jokes</a>
+  <img src="./vibe-coding.svg" width="800" alt="Nick vibe coding at night while an AI assistant takes a design request too literally" />
 
   <br/><br/>
 
