@@ -3,12 +3,12 @@
     <style>
       
       .tw { font-family: 'Fira Code', 'JetBrains Mono', 'Courier New', monospace; font-size: 15px; fill: #c9d1d9; }
-      .pu { fill: #ffa65c; font-weight: bold; }
+      .pu { fill: #00ff87; font-weight: bold; }
       .ps { fill: #c9d1d9; }
-      .pc { fill: #f0883e; font-weight: bold; }
+      .pc { fill: #00ff87; font-weight: bold; }
       .st { fill: #8b949e; }
-      .sok { fill: #ffa65c; font-weight: bold; }
-      .srd { fill: #ff922e; font-weight: bold; }
+      .sok { fill: #00ff87; font-weight: bold; }
+      .srd { fill: #00ff87; font-weight: bold; }
     </style>
   </defs>
 
@@ -32,4 +32,4 @@
     <text x="40" y="76" class="pu">$ tail -4 hackathon.log</text><g><clipPath id="j0"><rect x="39" y="85" width="535" height="24"><animate attributeName="width" values="0;0;535;535;0;0" keyTimes="0;0.03;0.16;.98;.981;1" dur="11s" repeatCount="indefinite"/></rect></clipPath><text x="40" y="102" clip-path="url(#j0)"><tspan fill="#a5afba">[21:00]</tspan><tspan x="124" class="pu">Me</tspan><tspan x="181" fill="#e2e5e8">Let’s keep it simple.</tspan></text></g>
 <g><clipPath id="j1"><rect x="39" y="110" width="535" height="24"><animate attributeName="width" values="0;0;535;535;0;0" keyTimes="0;0.18;0.31;.98;.981;1" dur="11s" repeatCount="indefinite"/></rect></clipPath><text x="40" y="127" clip-path="url(#j1)"><tspan fill="#a5afba">[21:03]</tspan><tspan x="124" class="pu">Me</tspan><tspan x="181" fill="#e2e5e8">What if we add a drone?</tspan></text></g>
 <g><clipPath id="j2"><rect x="39" y="135" width="535" height="24"><animate attributeName="width" values="0;0;535;535;0;0" keyTimes="0;0.33;0.46;.98;.981;1" dur="11s" repeatCount="indefinite"/></rect></clipPath><text x="40" y="152" clip-path="url(#j2)"><tspan fill="#a5afba">[03:47]</tspan><tspan x="124" class="pu">Team</tspan><tspan x="181" fill="#e2e5e8">Is anything flying yet?</tspan></text></g>
-<g><clipPath id="j3"><rect x="39" y="160" width="535" height="24"><animate attributeName="width" values="0;0;535;535;0;0" keyTimes="0;0.55;0.68;.98;.981;1" dur="11s" repeatCount="indefinite"/></rect></clipPath><text x="40" y="177" clip-path="url(#j3)"><tspan fill="#a5afba">[03:48]</tspan><tspan x="124" class="pu">Me</tspan><tspan x="181" fill="#ffb968">Just the deadline.</tspan></text></g><rect x="354" y="165" width="8" height="14" fill="#ff922e" opacity="0"><animate attributeName="opacity" values="0;1;0;1;0;1;0;1;0" keyTimes="0;.68;.72;.76;.8;.84;.88;.92;1" dur="11s" repeatCount="indefinite"/></rect></g></svg>
+<g><clipPath id="j3"><rect x="39" y="160" width="535" height="24"><animate attributeName="width" values="0;0;535;535;0;0" keyTimes="0;0.55;0.68;.98;.981;1" dur="11s" repeatCount="indefinite"/></rect></clipPath><text x="40" y="177" clip-path="url(#j3)"><tspan fill="#a5afba">[03:48]</tspan><tspan x="124" class="pu">Me</tspan><tspan x="181" fill="#00ff87">Just the deadline.</tspan></text></g><rect x="354" y="165" width="8" height="14" fill="#00ff87" opacity="0"><animate attributeName="opacity" values="0;1;0;1;0;1;0;1;0" keyTimes="0;.68;.72;.76;.8;.84;.88;.92;1" dur="11s" repeatCount="indefinite"/></rect></g></svg>
