@@ -1,65 +1,23 @@
 <div align="center">
-  <img src="./hello_terminal_animated.svg" width="620" alt="NICK in an animated terminal" />
-  <h2>Hey, I’m Nikhil Awadhwal. Call me Nick.</h2>
-  <p>Electronics and Communication Engineering · PCET’s NMIET · Pune, India</p>
-  <p><a href="https://www.linkedin.com/in/nikhilawadhwal">LinkedIn</a> &nbsp; / &nbsp; <a href="mailto:nikhil24x5183@gmail.com">Email</a> &nbsp; / &nbsp; <a href="https://github.com/NickXBT?tab=repositories">Repositories</a></p>
+  <img src="./hello_terminal_animated.svg" width="620" alt="NICK animated terminal" />
 </div>
 
-<img src="./assets/pune-workbench.svg" width="100%" alt="Pixel art of Nick at an electronics bench with a drone flying over Pune at sunset" />
+<img src="./assets/arcade/midnight.svg" width="100%" alt="Pixel art of a neon sports car and a drone racing through a city at sunset" />
 
-## On my workbench
+<p align="center">
+  <a href="https://github.com/Atharvchaskar008/YCCE-HACKKUMBH2026_DREAMON"><img width="48%" src="./assets/arcade/dreamon.svg" alt="DREAMON wildlife simulation" /></a>
+  <a href="https://github.com/NickXBT/bolohelp"><img width="48%" src="./assets/arcade/bolohelp.svg" alt="BoloHelp voice assistant" /></a>
+  <br />
+  <a href="https://github.com/NickXBT/tracefinders"><img width="48%" src="./assets/arcade/sampark.svg" alt="SAMPARK network analysis" /></a>
+  <a href="https://github.com/NickXBT/PUNEHACKATHON"><img width="48%" src="./assets/arcade/securecode.svg" alt="SecureCode AI" /></a>
+</p>
 
-My favorite part of a hackathon is handing someone the keyboard. Can they record a sale just by speaking? Can they draw a highway across a forest and see which habitats it splits?
+<img src="https://raw.githubusercontent.com/NickXBT/NickXBT/output/github-contribution-grid-snake-dark.svg" width="100%" alt="A snake collecting my GitHub contributions" />
 
-I build web apps to try out ideas like these. On the electronics side, I’m exploring drone firmware and how to run AI models on small devices.
-
-## Projects you can explore
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [DREAMON](https://github.com/Atharvchaskar008/YCCE-HACKKUMBH2026_DREAMON)
-
-Draw a highway across a simulated forest, add a wildlife crossing and see which areas reconnect.
-
-[Try the wildlife dashboard ↗](https://dreamon-green.vercel.app)
-
-</td>
-<td width="50%" valign="top">
-
-### [BoloHelp](https://github.com/NickXBT/bolohelp)
-
-A voice assistant for kirana shops. Shopkeepers can speak a sale or expense and check a customer’s outstanding balance.
-
-[Explore the voice workflow ↗](https://github.com/NickXBT/bolohelp#readme)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [SAMPARK](https://github.com/NickXBT/tracefinders)
-
-Explore connections across investigation records in a network graph. A link gives investigators a lead to check.
-
-</td>
-<td width="50%" valign="top">
-
-### [SecureCode AI](https://github.com/NickXBT/PUNEHACKATHON)
-
-A code review tool that flags potential security issues and uses Algorand for pay-per-use audits.
-
-</td>
-</tr>
-</table>
-
-## Tools I use
-
-**Software** &nbsp; `Python` `JavaScript` `TypeScript` `Node.js` `PostgreSQL`  
-**Electronics** &nbsp; `C++` `Arduino`  
-**Development** &nbsp; `Git` `Docker` `Vercel`
-
----
-
-**Open to internships and hackathon teams** working on AI, robotics or web apps. [Tell me what you’re building →](https://www.linkedin.com/in/nikhilawadhwal)
+<p align="center">
+  <a href="https://www.linkedin.com/in/nikhilawadhwal"><img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="mailto:nikhil24x5183@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="40" alt="Email" /></a>
+  &nbsp;
+  <a href="https://github.com/NickXBT?tab=repositories"><img src="https://skillicons.dev/icons?i=github" width="40" alt="All repositories" /></a>
+</p>
