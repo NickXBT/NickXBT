@@ -1,168 +1,37 @@
-<div align="center">
+# ⚡ Hey, I’m Nikhil Awadhwal
 
-  <!-- 1. Hacker Terminal Animation Showcase (NICK 3D Figlet Block Terminal) -->
-  <img src="https://raw.githubusercontent.com/NickXBT/NickXBT/main/hello_terminal_animated.svg" width="620" alt="Hacker Terminal Animation NICK" />
+I study Electronics and Communication Engineering at **PCET’s NMIET in Pune**. I build web apps for campus, experiment with AI, and occasionally spend an hour debugging a loose wire in Python.
 
-  <br/><br/>
+[Portfolio ↗](https://nikhil-awadhwal.vercel.app) · [LinkedIn](https://www.linkedin.com/in/nikhilawadhwal/) · [Email me](mailto:nikhil24x5183@gmail.com)
 
-  <img src="./hackathon-log.svg" width="620" alt="24 jokes about my weekends at tech events" />
+## What happens after the hackathon?
 
-  <br/><br/>
+Sometimes you have to use your own software on Monday.
 
-  <img src="./vibe-coding.svg" width="800" alt="Nick vibe coding at night while an AI assistant takes a design request too literally" />
+**[ECE Campus ERP](https://github.com/NickXBT/ece-campus-erp)** is the one I’d show you first. My department uses it to manage timetables, approve certificates, and track student credits. I like working on problems where I can walk down the hall and ask someone what’s broken.
 
-  <br/><br/>
+### Two more questions I’ve built around
 
-  <img src="./night-flight.svg" width="800" alt="Night flight animation with a drone and synchronized illustrative code" />
+| The question | The project |
+| --- | --- |
+| How do investigators spot connections across scattered records? | **[Trace Finders](https://github.com/NickXBT/tracefinders)** uses AI to map links across evidence sources. Smart India Hackathon finalist. |
+| How might a changing habitat affect an endangered species? | I contributed to **[DREAMON](https://github.com/Atharvchaskar008/YCCE-HACKKUMBH2026_DREAMON)**, a virtual lab for exploring population and habitat changes. |
 
-  <br/><br/>
+**In my toolkit**  
+`TypeScript` · `JavaScript` · `Python` · `HTML` · `CSS`
 
-  <!-- 3. Dynamic Typing SVG -->
-  <a href="https://github.com/NickXBT">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=1000&color=55FF55&background=0D111700&center=true&vCenter=true&width=750&lines=%E2%9A%A1+AI+Systems+Architect+%26+Full-Stack+Developer;%F0%9F%A4%96+Building+Autonomous+Robotics+%26+AI-Powered+Agents;%F0%9F%9B%A1%EF%B8%8F+SIH+Finalist+%7C+x402+Global+Challenge+Developer;%F0%9F%9A%81+ECE+Student+@+NMIET+Pune+(CGPA+8.64)+%7C+ISRO+Participant" alt="Typing SVG" />
-  </a>
+**On my workbench**  
+I’m learning how AI agents coordinate tasks and how drone firmware turns instructions into motion.
 
-  <br/><br/>
-
-  <!-- 4. Developer Badges -->
-  <img src="https://img.shields.io/badge/Degree-B.Tech%20ECE%20%40%20NMIET-15803D?style=for-the-badge&logo=academic-tree&logoColor=white" alt="ECE Student"/>
-  <img src="https://img.shields.io/badge/CGPA-8.64%20%2F%2010.0-052E16?style=for-the-badge&logo=award&logoColor=white" alt="CGPA"/>
-  <img src="https://img.shields.io/badge/Role-AI_%26_Robotics_Engineer-22C55E?style=for-the-badge&logo=robot&logoColor=white" alt="Role"/>
-  <img src="https://img.shields.io/badge/Repos-17%20Public%20Repositories-55FF55?style=for-the-badge&logo=github&logoColor=black" alt="17 Repos"/>
-
-  <br/><br/>
-
-  <!-- 5. Interactive Buttons -->
-  <a href="https://NickXBT.github.io/resturant">
-    <img src="https://img.shields.io/badge/Portfolio-Live_Showcase-55FF55?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio"/>
-  </a>
-  <a href="https://linkedin.com/in/nikhilawadhwal">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:nikhil24x5183@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-
-  <br/><br/>
-
-  <!-- 6. Profile Views & Follower Telemetry -->
-  <img src="https://komarev.com/ghpvc/?username=NickXBT&color=22c55e&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/NickXBT?style=for-the-badge&color=15803d&labelColor=0d1117&logo=github" alt="Followers"/>
-  <img src="https://img.shields.io/github/stars/NickXBT?style=for-the-badge&color=55ff55&labelColor=0d1117&logo=github" alt="Stars"/>
-
-</div>
-
-<br/>
-
----
-
-## 🛠️ Engineering Arsenal // Tech Stack
-
-<div align="center">
-
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-944_KB-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/Python-755_KB-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/HTML5-572_KB-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/TypeScript-213_KB-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/CSS3-113_KB-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-</p>
-
-<br/>
-
-<p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,python,html,css,ts,cpp,nodejs,express,postgres,docker,vercel,git,github,arduino&theme=dark" alt="Skill Icons Matrix"/>
-  </a>
-</p>
-
-</div>
-
----
-
-<div align="center">
-
-  <img src="https://raw.githubusercontent.com/NickXBT/NickXBT/profile-activity/github-activity.svg" width="100%" alt="Public GitHub activity, pull requests, commits, streaks and 12 weeks of contributions" />
-
-  <img src="https://raw.githubusercontent.com/NickXBT/NickXBT/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution grid snake animation" />
-
-</div>
-
----
-
-## ⚡ Featured Projects & Security Operations
+I’m open to **software engineering, AI, and robotics internships**. [Tell me what you’re building →](mailto:nikhil24x5183@gmail.com)
 
 <details>
-<summary><b>🕵️ TRACE FINDERS — AI Criminal Network Analysis (SIH Finalist)</b></summary>
-<br/>
-AI-powered criminal network analysis & evidence fusion system engineered to process heterogeneous forensic data.
-<br/>
-📂 <b>Repository</b>: <a href="https://github.com/NickXBT/tracefinders">NickXBT/tracefinders</a>
+<summary>🔌 Did you check the wire?</summary>
+
+Yes. Right after rewriting the entire function.
+
+![A look at my hackathon weekends](./hackathon-log.svg)
+
+![A drone on a night flight alongside its code](./night-flight.svg)
+
 </details>
-
-<br/>
-
-<details>
-<summary><b>🛡️ ScanShield — AI Scam & Fraud Detection Platform</b></summary>
-<br/>
-Scans SMS, WhatsApp, emails, screenshots, URLs, and documents to flag phishing and scam risks.
-<br/>
-🔗 <b>Live Demo</b>: <a href="https://scamshield-ten-theta.vercel.app">scamshield-ten-theta.vercel.app</a>
-</details>
-
-<br/>
-
-<details>
-<summary><b>⚡ VibeShield — AI Code Security Auditor (x402 Global Challenge)</b></summary>
-<br/>
-AI agent built at x402 Global Challenge PreHack (Bengaluru) using Algorand HTTP 402 pay-per-use micropayments (~0.5 ALGO/scan) to issue on-chain NFT audit certificates.
-<br/>
-🔗 <b>Live Demo</b>: <a href="https://hackthonn-two.vercel.app">hackthonn-two.vercel.app</a> | 📂 <b>Repo</b>: <a href="https://github.com/NickXBT/x402">NickXBT/x402</a>
-</details>
-
-<br/>
-
-<details>
-<summary><b>🏢 ECE Department ERP — Smart Academic Management System</b></summary>
-<br/>
-Digitizes timetables, certificate approvals, and credit workflows with role-based student/faculty dashboards.
-<br/>
-🔗 <b>Live Demo</b>: <a href="https://ece-campus-erp-8qn9.vercel.app">ece-campus-erp-8qn9.vercel.app</a> | 📂 <b>Repo</b>: <a href="https://github.com/NickXBT/ece-campus-erp">NickXBT/ece-campus-erp</a>
-</details>
-
-<br/>
-
-<details>
-<summary><b>🛒 SmartMart — Queueless Self-Billing App</b></summary>
-<br/>
-Self-checkout retail app with customer portal & admin inventory pricing dashboard.
-<br/>
-📂 <b>Repository</b>: <a href="https://github.com/NickXBT/smartmart-self-billing-app">NickXBT/smartmart-self-billing-app</a>
-</details>
-
----
-
-## 🎯 Active Directives // Current Focus
-
-```yaml
-learning: "AI Autonomous Agents, LLM Orchestration, Data Structures & Algorithms, Drone Firmware"
-building: "ScanShield AI Fraud Detection & VibeShield Web3 Code Security"
-exploring: "ISRO Space Tech AI & Jetson Nano Edge Robotics"
-open_to: "AI / Robotics / Software Engineering Internships & Collaborations"
-```
-
-<div align="center">
-
-  <a href="mailto:nikhil24x5183@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-nikhil24x5183%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  &nbsp;
-  <a href="https://linkedin.com/in/nikhilawadhwal">
-    <img src="https://img.shields.io/badge/LinkedIn-nikhilawadhwal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/NickXBT">
-    <img src="https://img.shields.io/badge/GitHub-NickXBT-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-
-</div>
