@@ -4,21 +4,30 @@ I study Electronics and Communication Engineering at **PCET’s NMIET in Pune**.
 
 [Portfolio ↗](https://nikhil-awadhwal.vercel.app) · [LinkedIn](https://www.linkedin.com/in/nikhilawadhwal/) · [Email me](mailto:nikhil24x5183@gmail.com)
 
-## What happens after the hackathon?
-
-Sometimes you have to use your own software on Monday.
+## Featured Projects
 
 **[ECE Campus ERP](https://github.com/NickXBT/ece-campus-erp)** is the one I’d show you first. My department uses it to manage timetables, approve certificates, and track student credits. I like working on problems where I can walk down the hall and ask someone what’s broken.
 
-### Two more questions I’ve built around
-
-| The question | The project |
+| Project | What it does |
 | --- | --- |
-| How do investigators spot connections across scattered records? | **[Trace Finders](https://github.com/NickXBT/tracefinders)** uses AI to map links across evidence sources. Smart India Hackathon finalist. |
-| How might a changing habitat affect an endangered species? | I contributed to **[DREAMON](https://github.com/Atharvchaskar008/YCCE-HACKKUMBH2026_DREAMON)**, a virtual lab for exploring population and habitat changes. |
+| [Trace Finders](https://github.com/NickXBT/tracefinders) | Helps investigators see how people and records connect across evidence sources. Smart India Hackathon finalist. |
+| [BoloHelp](https://github.com/NickXBT/bolohelp) | Gives kirana shopkeepers a voice interface for everyday shop tasks. [Try the demo](https://bolohelp.vercel.app/) |
+| [DREAMON](https://github.com/Atharvchaskar008/YCCE-HACKKUMBH2026_DREAMON) | I contributed to this virtual lab for exploring how habitat changes could affect endangered populations. |
 
-**In my toolkit**  
-`TypeScript` · `JavaScript` · `Python` · `HTML` · `CSS`
+## Mini Projects
+
+- **[Builder Card](https://github.com/NickXBT/builder-card)** turns a GitHub username into a dashboard of starred repositories, languages, and contribution activity.
+- **[ARIA](https://github.com/NickXBT/aura-skincare-voice-agent)** lets skincare customers ask support questions by voice or text. [Try the demo](https://aura-skincare-voice-agent.vercel.app/)
+- **[SmartMart Self-Billing](https://github.com/NickXBT/smartmart-self-billing-app)** lets shoppers handle their own billing and skip the checkout queue.
+
+## Tech Stack
+
+| Area | What I use |
+| --- | --- |
+| Languages | TypeScript, JavaScript, Python |
+| Frontend | React, Next.js, HTML, CSS, Tailwind CSS |
+| APIs | GitHub REST API for Builder Card, Web Speech API for ARIA |
+| Build and deployment | Vite, Vercel |
 
 **On my workbench**  
 I’m learning how AI agents coordinate tasks and how drone firmware turns instructions into motion.
